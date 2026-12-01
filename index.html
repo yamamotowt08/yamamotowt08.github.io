@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公開ツールの入口</title>
+<meta name="description" content="公開しているツールの入口ページです。ボタンを押すだけで使えます。">
+<style>
+  :root {
+    --bg: #f5f7fa; --card: #ffffff; --text: #1f2933; --sub: #52606d; --line: #d9e2ec;
+    --accent: #1f4e79; --accent-2: #2e75b6; --dl: #c55a11; --soft: #eef3f9; --warn-bg: #fff4d6; --warn-line: #e0b84c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #12161c; --card: #1b2129; --text: #e6eaef; --sub: #a6b0bb; --line: #2c3540;
+      --accent: #8cb8e6; --accent-2: #5b9bd8; --dl: #f09a5b; --soft: #222b36; --warn-bg: #2e2816; --warn-line: #a9862c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.7;
+         font-family: "游ゴシック", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 32px 16px 56px; }
+  h1 { margin: 0; font-size: 1.8rem; color: var(--accent); }
+  .lead { margin: 6px 0 20px; color: var(--sub); }
+  .how { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 28px; padding: 0; list-style: none; }
+  .how li { background: var(--soft); border-radius: 999px; padding: 6px 14px; font-weight: bold; color: var(--accent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+          display: flex; flex-direction: column; }
+  .thumb { aspect-ratio: 16 / 9; background: var(--soft); border-bottom: 1px solid var(--line); overflow: hidden;
+           display: flex; align-items: center; justify-content: center; color: var(--sub); font-weight: bold; }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block; }
+  .body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .body h2 { margin: 0; font-size: 1.15rem; }
+  .body p { margin: 0; color: var(--sub); font-size: .95rem; flex: 1; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { font-size: .78rem; border: 1px solid var(--line); border-radius: 6px; padding: 1px 8px; color: var(--sub); }
+  .btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+  .btn { display: inline-block; padding: 9px 14px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: .95rem; }
+  .btn.open { background: var(--accent-2); color: #fff; }
+  .btn.dl { background: transparent; color: var(--dl); border: 2px solid var(--dl); }
+  .small { font-size: .82rem; color: var(--sub); }
+  .small a { color: var(--sub); }
+  .note { margin-top: 32px; background: var(--warn-bg); border-left: 4px solid var(--warn-line); border-radius: 6px; padding: 12px 16px; }
+  .note p { margin: 4px 0; }
+  footer { margin-top: 24px; color: var(--sub); font-size: .85rem; }
+  footer a { color: var(--accent); }
+  @media (max-width: 480px) { h1 { font-size: 1.45rem; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>公開ツールの入口</h1>
+  <p class="lead">使いたいツールのボタンを押すだけで使えます。どのパソコンからでも、このページ（https://yamamotowt08.github.io/）を開けば全部あります。</p>
+  <ul class="how">
+    <li>① ツールを選ぶ</li>
+    <li>② 「開いて使う」を押す</li>
+    <li>③ そのまま使える（インストール不要）</li>
+  </ul>
+
+  <div class="grid">
+    <article class="card">
+      <div class="thumb"><img src="img/genchi-photo-tool.jpg" alt="現地写真整理ツールの画面" loading="lazy"></div>
+      <div class="body">
+        <h2>現地写真整理ツール</h2>
+        <p>現地調査の写真から、写真位置図と写真台帳（Word）を作ります。</p>
+        <div class="tags"><span class="tag">HTML 版</span><span class="tag">EXE 版</span></div>
+        <div class="btns">
+          <a class="btn open" href="https://yamamotowt08.github.io/genchi-photo-tool/">開いて使う</a>
+          <a class="btn dl" href="https://github.com/yamamotowt08/genchi-photo-tool/releases/latest">ダウンロード</a>
+        </div>
+        <span class="small"><a href="https://github.com/yamamotowt08/genchi-photo-tool">保管箱（変更の記録）</a></span>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="img/a3-mihiraki-tool.jpg" alt="A3見開き作成ツールの画面" loading="lazy"></div>
+      <div class="body">
+        <h2>A3見開き作成ツール</h2>
+        <p>報告書の PDF を、A3 横の見開き（2 アップ・ページ番号つき）にまとめます。</p>
+        <div class="tags"><span class="tag">HTML 版</span><span class="tag">EXE 版</span></div>
+        <div class="btns">
+          <a class="btn open" href="https://yamamotowt08.github.io/a3-mihiraki-tool/">開いて使う</a>
+          <a class="btn dl" href="https://github.com/yamamotowt08/a3-mihiraki-tool/releases/latest">ダウンロード</a>
+        </div>
+        <span class="small"><a href="https://github.com/yamamotowt08/a3-mihiraki-tool">保管箱（変更の記録）</a></span>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="img/zumen-suryo-check.jpg" alt="図面・数量計算書チェックの画面" loading="lazy"></div>
+      <div class="body">
+        <h2>図面・数量計算書チェック</h2>
+        <p>図面と数量計算書の数字が合っているかを確かめます。</p>
+        <div class="tags"><span class="tag">HTML 版</span><span class="tag">EXE 版</span></div>
+        <div class="btns">
+          <a class="btn open" href="https://yamamotowt08.github.io/zumen-suryo-check/">開いて使う</a>
+          <a class="btn dl" href="https://github.com/yamamotowt08/zumen-suryo-check/releases/latest">ダウンロード</a>
+        </div>
+        <span class="small"><a href="https://github.com/yamamotowt08/zumen-suryo-check">保管箱（変更の記録）</a></span>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb">フローチャート＋工程表</div>
+      <div class="body">
+        <h2>フローチャート＋工程表ツール</h2>
+        <p>手順を書くと、フローチャート（PowerPoint）と工程表（Excel）を作ります。</p>
+        <div class="tags"><span class="tag">ダウンロードして使う</span></div>
+        <div class="btns">
+          <a class="btn dl" href="https://github.com/yamamotowt08/flowchart-koutei-tool/releases/latest">ダウンロード</a>
+        </div>
+        <span class="small"><a href="https://github.com/yamamotowt08/flowchart-koutei-tool">保管箱（変更の記録）</a></span>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb">PowerPoint フローチャート</div>
+      <div class="body">
+        <h2>PowerPoint フローチャート</h2>
+        <p>PowerPoint で手順を打ち込むと、フローチャートを自動で作ります（マクロ）。</p>
+        <div class="tags"><span class="tag">ダウンロードして使う</span><span class="tag">マクロ</span></div>
+        <div class="btns">
+          <a class="btn dl" href="https://github.com/yamamotowt08/ppt-flowchart-tool/releases/latest">ダウンロード</a>
+        </div>
+        <span class="small"><a href="https://github.com/yamamotowt08/ppt-flowchart-tool">保管箱（変更の記録）</a></span>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="img/gijutsushi-9-4-note.jpg" alt="技術士 9-4 答案ノートの画面" loading="lazy"></div>
+      <div class="body">
+        <h2>技術士 9-4 答案ノート</h2>
+        <p>技術士（建設部門 9-4）の過去問の模範解答と予想問題をまとめた学習ノートです。</p>
+        <div class="tags"><span class="tag">HTML 版</span></div>
+        <div class="btns">
+          <a class="btn open" href="https://yamamotowt08.github.io/gijutsushi-9-4-note/">開いて使う</a>
+          <a class="btn dl" href="https://github.com/yamamotowt08/gijutsushi-9-4-note/releases/latest">ダウンロード</a>
+        </div>
+        <span class="small"><a href="https://github.com/yamamotowt08/gijutsushi-9-4-note">保管箱（変更の記録）</a></span>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb"><img src="img/ai-tool-guide.jpg" alt="AI 初心者向け手順書の画面" loading="lazy"></div>
+      <div class="body">
+        <h2>AI 初心者向け手順書</h2>
+        <p>AI（Claude）でツールを作る・直す・公開するまでの手順書（Word・PDF）です。</p>
+        <div class="tags"><span class="tag">Word</span><span class="tag">PDF</span></div>
+        <div class="btns">
+          <a class="btn open" href="https://yamamotowt08.github.io/ai-tool-guide/">開いて見る</a>
+          <a class="btn dl" href="https://github.com/yamamotowt08/ai-tool-guide/releases/latest">ダウンロード</a>
+        </div>
+        <span class="small"><a href="https://github.com/yamamotowt08/ai-tool-guide">保管箱（変更の記録）</a></span>
+      </div>
+    </article>
+  </div>
+
+  <div class="note">
+    <p><strong>「開いて使う」</strong>：ブラウザ（Chrome・Edge）でそのまま使えます。古い画面のままのときは Ctrl＋F5 を押してください。</p>
+    <p><strong>「ダウンロード」</strong>：いつも最新版のページが開きます。ZIP をダウンロードして展開して使います。</p>
+  </div>
+
+  <footer>
+    <p>GitHub の全体の公開先（作る人向け・すべての保管箱）：<a href="https://github.com/yamamotowt08?tab=repositories">https://github.com/yamamotowt08?tab=repositories</a></p>
+  </footer>
+</main>
+</body>
+</html>
